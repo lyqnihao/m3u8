@@ -6,6 +6,255 @@
     "anime": "Anime"
   },
   "api_site": {
+    "api.ukuapi88.com": {
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "name": "U酷影视",
+      "category": "general",
+      "region": "both",
+      "priority": 1,
+      "globalPriority": 1
+    },
+    "jinyingzy.com": {
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "name": "金鹰点播",
+      "category": "general",
+      "region": "both",
+      "priority": 2,
+      "globalPriority": 2
+    },
+    "360zy.com": {
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "name": "360 资源",
+      "category": "general",
+      "region": "both",
+      "priority": 3,
+      "globalPriority": 3
+    },
+    "apilsbzy1.com": {
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "name": "老色逼",
+      "category": "general",
+      "region": "both",
+      "priority": 4,
+      "globalPriority": 4
+    },
+    "api.guangsuapi.com": {
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "name": "光速资源",
+      "category": "general",
+      "region": "both",
+      "priority": 5,
+      "globalPriority": 5
+    },
+    "ffzyapi.com": {
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "name": "非凡资源",
+      "category": "general",
+      "region": "both",
+      "priority": 6,
+      "globalPriority": 6
+    },
+    "yayazy3.com": {
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "name": "鸭鸭资源",
+      "category": "general",
+      "region": "both",
+      "priority": 7,
+      "globalPriority": 7
+    },
+    "caiji.moduapi.cc": {
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "name": "魔都动漫",
+      "category": "general",
+      "region": "both",
+      "priority": 8,
+      "globalPriority": 8
+    },
+    "heiliaozy.cc": {
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "name": "黑料资源",
+      "category": "general",
+      "region": "both",
+      "priority": 9,
+      "globalPriority": 9
+    },
+    "www.haohuazy.com": {
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "name": "豪华资源",
+      "category": "general",
+      "region": "both",
+      "priority": 10,
+      "globalPriority": 10
+    },
+    "xingba111.com": {
+      "api": "https://xingba222.com/api.php/provide/vod",
+      "name": "杏吧资源",
+      "category": "general",
+      "region": "both",
+      "priority": 11,
+      "globalPriority": 11
+    },
+    "aosikazy.com": {
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "name": "奥斯卡",
+      "category": "general",
+      "region": "both",
+      "priority": 12,
+      "globalPriority": 12
+    },
+    "ckzy.me": {
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "name": "CK-资源",
+      "category": "general",
+      "region": "both",
+      "priority": 13,
+      "globalPriority": 13
+    },
+    "hsckzy.xyz": {
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "name": "黄色仓库",
+      "category": "general",
+      "region": "both",
+      "priority": 14,
+      "globalPriority": 14
+    },
+    "jkunzyapi.com": {
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "name": "jkun资源",
+      "category": "general",
+      "region": "both",
+      "priority": 15,
+      "globalPriority": 15
+    },
+    "www.moduzy.net": {
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "魔都资源",
+      "category": "general",
+      "region": "both",
+      "priority": 16,
+      "globalPriority": 16
+    },
+    "www.huyaapi.com": {
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "name": "虎牙资源",
+      "category": "general",
+      "region": "both",
+      "priority": 17,
+      "globalPriority": 17
+    },
+    "www.hongniuzy.com": {
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "name": "红牛资源",
+      "category": "general",
+      "region": "both",
+      "priority": 18,
+      "globalPriority": 18
+    },
+    "doudouzy.com": {
+      "api": "https://api.douapi.cc/api.php/provide/vod",
+      "name": "豆豆资源",
+      "category": "general",
+      "region": "both",
+      "priority": 19,
+      "globalPriority": 19
+    },
+    "155zy2.com": {
+      "api": "https://155api.com/api.php/provide/vod",
+      "name": "155-资源",
+      "category": "general",
+      "region": "both",
+      "priority": 20,
+      "globalPriority": 20
+    },
+    "apiyutu.com": {
+      "api": "https://apiyutu.com/api.php/provide/vod",
+      "name": "玉兔资源",
+      "category": "general",
+      "region": "both",
+      "priority": 21,
+      "globalPriority": 21
+    },
+    "zuida.xyz": {
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "name": "最大资源",
+      "category": "general",
+      "region": "both",
+      "priority": 22,
+      "globalPriority": 22
+    },
+    "slapibf.com": {
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "name": "森林资源",
+      "category": "general",
+      "region": "both",
+      "priority": 23,
+      "globalPriority": 23
+    },
+    "xiaojizy.live": {
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "name": "小鸡资源",
+      "category": "general",
+      "region": "both",
+      "priority": 24,
+      "globalPriority": 24
+    },
+    "bdzy1.com": {
+      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
+      "name": "百度云zy",
+      "category": "general",
+      "region": "both",
+      "priority": 25,
+      "globalPriority": 25
+    },
+    "wujinzy.com": {
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "name": "无尽影视",
+      "category": "general",
+      "region": "both",
+      "priority": 26,
+      "globalPriority": 26
+    },
+    "didizy.com": {
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "name": "滴滴资源",
+      "category": "general",
+      "region": "both",
+      "priority": 27,
+      "globalPriority": 27
+    },
+    "thzy8.me": {
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "name": "桃花资源",
+      "category": "general",
+      "region": "both",
+      "priority": 28,
+      "globalPriority": 28
+    },
+    "apidanaizi.com": {
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "name": "大奶子",
+      "category": "general",
+      "region": "both",
+      "priority": 29,
+      "globalPriority": 29
+    },
+    "lovedan.net": {
+      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
+      "name": "艾旦影视",
+      "category": "general",
+      "region": "both",
+      "priority": 30,
+      "globalPriority": 30
+    },
+    "dadizy11.com": {
+      "api": "https://dadiapi.com/feifei",
+      "name": "大地资源",
+      "category": "general",
+      "region": "both",
+      "priority": 23,
+      "globalPriority": 23,
+      "disabled": true
+    },
     "dyttzy": {
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
       "name": "电影天堂",
@@ -13,7 +262,8 @@
       "region": "cn",
       "detail": "http://caiji.dyttzyapi.com",
       "priority": 0,
-      "globalPriority": 0
+      "globalPriority": 0,
+      "disabled": true
     },
     "iqiyizyapi.com": {
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -21,7 +271,8 @@
       "category": "general",
       "region": "both",
       "priority": 1,
-      "globalPriority": 1
+      "globalPriority": 1,
+      "disabled": true
     },
     "dbzy.tv": {
       "api": "https://caiji.dbzy5.com/api.php/provide/vod",
@@ -29,7 +280,8 @@
       "category": "general",
       "region": "both",
       "priority": 2,
-      "globalPriority": 2
+      "globalPriority": 2,
+      "disabled": true
     },
     "mtzy.me": {
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
@@ -37,7 +289,8 @@
       "category": "general",
       "region": "both",
       "priority": 3,
-      "globalPriority": 3
+      "globalPriority": 3,
+      "disabled": true
     },
     "wolongzyw.com": {
       "api": "https://wolongzyw.com/api.php/provide/vod",
@@ -45,7 +298,8 @@
       "category": "general",
       "region": "both",
       "priority": 4,
-      "globalPriority": 4
+      "globalPriority": 4,
+      "disabled": true
     },
     "ikunzy.com": {
       "api": "https://ikunzyapi.com/api.php/provide/vod",
@@ -53,7 +307,8 @@
       "category": "general",
       "region": "both",
       "priority": 5,
-      "globalPriority": 5
+      "globalPriority": 5,
+      "disabled": true
     },
     "dyttzyapi.com": {
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
@@ -61,7 +316,8 @@
       "category": "general",
       "region": "both",
       "priority": 6,
-      "globalPriority": 6
+      "globalPriority": 6,
+      "disabled": true
     },
     "www.maoyanzy.com": {
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
@@ -69,7 +325,8 @@
       "category": "general",
       "region": "both",
       "priority": 7,
-      "globalPriority": 7
+      "globalPriority": 7,
+      "disabled": true
     },
     "cj.lzcaiji.com": {
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
@@ -77,15 +334,8 @@
       "category": "general",
       "region": "both",
       "priority": 8,
-      "globalPriority": 8
-    },
-    "360zy.com": {
-      "api": "https://360zyzz.com/api.php/provide/vod",
-      "name": "360 资源",
-      "category": "general",
-      "region": "both",
-      "priority": 9,
-      "globalPriority": 9
+      "globalPriority": 8,
+      "disabled": true
     },
     "jszyapi.com": {
       "api": "https://jszyapi.com/api.php/provide/vod",
@@ -93,23 +343,8 @@
       "category": "general",
       "region": "both",
       "priority": 10,
-      "globalPriority": 10
-    },
-    "www.moduzy.net": {
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "name": "魔都资源",
-      "category": "general",
-      "region": "both",
-      "priority": 11,
-      "globalPriority": 11
-    },
-    "ffzyapi.com": {
-      "api": "https://api.ffzyapi.com/api.php/provide/vod",
-      "name": "非凡资源",
-      "category": "general",
-      "region": "both",
-      "priority": 12,
-      "globalPriority": 12
+      "globalPriority": 10,
+      "disabled": true
     },
     "bfzy.tv": {
       "api": "https://bfzyapi.com/api.php/provide/vod",
@@ -117,15 +352,8 @@
       "category": "general",
       "region": "both",
       "priority": 13,
-      "globalPriority": 13
-    },
-    "zuida.xyz": {
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "name": "最大资源",
-      "category": "general",
-      "region": "both",
-      "priority": 14,
-      "globalPriority": 14
+      "globalPriority": 13,
+      "disabled": true
     },
     "wujinzy.me": {
       "api": "https://api.wujinapi.me/api.php/provide/vod",
@@ -133,7 +361,8 @@
       "category": "general",
       "region": "both",
       "priority": 15,
-      "globalPriority": 15
+      "globalPriority": 15,
+      "disabled": true
     },
     "xinlangapi.com": {
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
@@ -141,7 +370,8 @@
       "category": "general",
       "region": "both",
       "priority": 16,
-      "globalPriority": 16
+      "globalPriority": 16,
+      "disabled": true
     },
     "api.wwzy.tv": {
       "api": "https://api.wwzy.tv/api.php/provide/vod",
@@ -149,7 +379,8 @@
       "category": "general",
       "region": "both",
       "priority": 17,
-      "globalPriority": 17
+      "globalPriority": 17,
+      "disabled": true
     },
     "www.subozy.com": {
       "api": "https://subocaiji.com/api.php/provide/vod",
@@ -157,15 +388,8 @@
       "category": "general",
       "region": "both",
       "priority": 18,
-      "globalPriority": 18
-    },
-    "jinyingzy.com": {
-      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "name": "金鹰点播",
-      "category": "general",
-      "region": "both",
-      "priority": 19,
-      "globalPriority": 19
+      "globalPriority": 18,
+      "disabled": true
     },
     "p2100.net": {
       "api": "https://p2100.net/api.php/provide/vod",
@@ -173,39 +397,8 @@
       "category": "general",
       "region": "both",
       "priority": 20,
-      "globalPriority": 20
-    },
-    "api.ukuapi88.com": {
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "name": "U酷影视",
-      "category": "general",
-      "region": "both",
-      "priority": 21,
-      "globalPriority": 21
-    },
-    "api.guangsuapi.com": {
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "name": "光速资源",
-      "category": "general",
-      "region": "both",
-      "priority": 22,
-      "globalPriority": 22
-    },
-    "www.hongniuzy.com": {
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "name": "红牛资源",
-      "category": "general",
-      "region": "both",
-      "priority": 23,
-      "globalPriority": 23
-    },
-    "caiji.moduapi.cc": {
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "name": "魔都动漫",
-      "category": "general",
-      "region": "both",
-      "priority": 24,
-      "globalPriority": 24
+      "globalPriority": 20,
+      "disabled": true
     },
     "www.ryzyw.com": {
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
@@ -213,31 +406,8 @@
       "category": "general",
       "region": "both",
       "priority": 25,
-      "globalPriority": 25
-    },
-    "www.haohuazy.com": {
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "name": "豪华资源",
-      "category": "general",
-      "region": "both",
-      "priority": 26,
-      "globalPriority": 26
-    },
-    "bdzy1.com": {
-      "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-      "name": "百度云zy",
-      "category": "general",
-      "region": "both",
-      "priority": 27,
-      "globalPriority": 27
-    },
-    "lovedan.net": {
-      "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
-      "name": "艾旦影视",
-      "category": "general",
-      "region": "both",
-      "priority": 28,
-      "globalPriority": 28
+      "globalPriority": 25,
+      "disabled": true
     },
     "lzizy.net": {
       "api": "https://cj.lziapi.com/api.php/provide/vod",
@@ -245,7 +415,8 @@
       "category": "general",
       "region": "both",
       "priority": 29,
-      "globalPriority": 29
+      "globalPriority": 29,
+      "disabled": true
     },
     "zuidazy.co": {
       "api": "https://zuidazy.me/api.php/provide/vod",
@@ -253,15 +424,8 @@
       "category": "general",
       "region": "both",
       "priority": 30,
-      "globalPriority": 30
-    },
-    "wujinzy.com": {
-      "api": "https://api.wujinapi.com/api.php/provide/vod",
-      "name": "无尽影视",
-      "category": "general",
-      "region": "both",
-      "priority": 31,
-      "globalPriority": 31
+      "globalPriority": 30,
+      "disabled": true
     },
     "wwzy.tv": {
       "api": "https://wwzy.tv/api.php/provide/vod",
@@ -269,7 +433,8 @@
       "category": "general",
       "region": "both",
       "priority": 32,
-      "globalPriority": 32
+      "globalPriority": 32,
+      "disabled": true
     },
     "1080zyk4.com": {
       "api": "https://api.yzzy-api.com/inc/apijson.php",
@@ -277,23 +442,8 @@
       "category": "general",
       "region": "both",
       "priority": 33,
-      "globalPriority": 33
-    },
-    "www.huyaapi.com": {
-      "api": "https://www.huyaapi.com/api.php/provide/vod",
-      "name": "虎牙资源",
-      "category": "general",
-      "region": "both",
-      "priority": 34,
-      "globalPriority": 34
-    },
-    "yayazy3.com": {
-      "api": "https://cj.yayazy.net/api.php/provide/vod",
-      "name": "鸭鸭资源",
-      "category": "general",
-      "region": "both",
-      "priority": 35,
-      "globalPriority": 35
+      "globalPriority": 33,
+      "disabled": true
     },
     "suonizy.net": {
       "api": "https://suoniapi.com/api.php/provide/vod",
@@ -301,7 +451,8 @@
       "category": "general",
       "region": "both",
       "priority": 36,
-      "globalPriority": 36
+      "globalPriority": 36,
+      "disabled": true
     },
     "kuaichezy.com": {
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
@@ -309,7 +460,8 @@
       "category": "general",
       "region": "both",
       "priority": 37,
-      "globalPriority": 37
+      "globalPriority": 37,
+      "disabled": true
     },
     "shandianzy.com": {
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
@@ -317,7 +469,8 @@
       "category": "general",
       "region": "both",
       "priority": 38,
-      "globalPriority": 38
+      "globalPriority": 38,
+      "disabled": true
     },
     "yhzy.cc": {
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
@@ -325,7 +478,8 @@
       "category": "general",
       "region": "both",
       "priority": 39,
-      "globalPriority": 39
+      "globalPriority": 39,
+      "disabled": true
     },
     "91md.me": {
       "api": "https://91md.me/api.php/provide/vod",
@@ -333,23 +487,8 @@
       "category": "general",
       "region": "both",
       "priority": 40,
-      "globalPriority": 40
-    },
-    "155zy2.com": {
-      "api": "https://155api.com/api.php/provide/vod",
-      "name": "155-资源",
-      "category": "general",
-      "region": "both",
-      "priority": 41,
-      "globalPriority": 41
-    },
-    "apiyutu.com": {
-      "api": "https://apiyutu.com/api.php/provide/vod",
-      "name": "玉兔资源",
-      "category": "general",
-      "region": "both",
-      "priority": 42,
-      "globalPriority": 42
+      "globalPriority": 40,
+      "disabled": true
     },
     "fhapi9.com": {
       "api": "http://fhapi9.com/api.php/provide/vod",
@@ -357,47 +496,8 @@
       "category": "general",
       "region": "both",
       "priority": 43,
-      "globalPriority": 43
-    },
-    "apilsbzy1.com": {
-      "api": "https://apilsbzy1.com/api.php/provide/vod",
-      "name": "老色逼",
-      "category": "general",
-      "region": "both",
-      "priority": 44,
-      "globalPriority": 44
-    },
-    "xiaojizy.live": {
-      "api": "https://api.xiaojizy.live/provide/vod",
-      "name": "小鸡资源",
-      "category": "general",
-      "region": "both",
-      "priority": 45,
-      "globalPriority": 45
-    },
-    "hsckzy.xyz": {
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
-      "name": "黄色仓库",
-      "category": "general",
-      "region": "both",
-      "priority": 46,
-      "globalPriority": 46
-    },
-    "apidanaizi.com": {
-      "api": "https://apidanaizi.com/api.php/provide/vod",
-      "name": "大奶子",
-      "category": "general",
-      "region": "both",
-      "priority": 47,
-      "globalPriority": 47
-    },
-    "jkunzyapi.com": {
-      "api": "https://jkunzyapi.com/api.php/provide/vod",
-      "name": "jkun资源",
-      "category": "general",
-      "region": "both",
-      "priority": 48,
-      "globalPriority": 48
+      "globalPriority": 43,
+      "disabled": true
     },
     "lbapi9.com": {
       "api": "https://lbapi9.com/api.php/provide/vod",
@@ -405,7 +505,8 @@
       "category": "general",
       "region": "both",
       "priority": 49,
-      "globalPriority": 49
+      "globalPriority": 49,
+      "disabled": true
     },
     "Naixxzy.com": {
       "api": "https://Naixxzy.com/api.php/provide/vod",
@@ -413,15 +514,8 @@
       "category": "general",
       "region": "both",
       "priority": 50,
-      "globalPriority": 50
-    },
-    "slapibf.com": {
-      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-      "name": "森林资源",
-      "category": "general",
-      "region": "both",
-      "priority": 51,
-      "globalPriority": 51
+      "globalPriority": 50,
+      "disabled": true
     },
     "apilj.com": {
       "api": "https://apilj.com/api.php/provide/vod",
@@ -429,7 +523,8 @@
       "category": "general",
       "region": "both",
       "priority": 52,
-      "globalPriority": 52
+      "globalPriority": 52,
+      "disabled": true
     },
     "shayuapi.com": {
       "api": "https://shayuapi.com/api.php/provide/vod",
@@ -437,39 +532,8 @@
       "category": "general",
       "region": "both",
       "priority": 53,
-      "globalPriority": 53
-    },
-    "doudouzy.com": {
-      "api": "https://api.douapi.cc/api.php/provide/vod",
-      "name": "豆豆资源",
-      "category": "general",
-      "region": "both",
-      "priority": 54,
-      "globalPriority": 54
-    },
-    "didizy.com": {
-      "api": "https://api.ddapi.cc/api.php/provide/vod",
-      "name": "滴滴资源",
-      "category": "general",
-      "region": "both",
-      "priority": 55,
-      "globalPriority": 55
-    },
-    "heiliaozy.cc": {
-      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
-      "name": "黑料资源",
-      "category": "general",
-      "region": "both",
-      "priority": 56,
-      "globalPriority": 56
-    },
-    "thzy8.me": {
-      "api": "https://thzy1.me/api.php/provide/vod",
-      "name": "桃花资源",
-      "category": "general",
-      "region": "both",
-      "priority": 57,
-      "globalPriority": 57
+      "globalPriority": 53,
+      "disabled": true
     },
     "www.jingpinx.com": {
       "api": "https://www.jingpinx.com/api.php/provide/vod",
@@ -477,15 +541,8 @@
       "category": "general",
       "region": "both",
       "priority": 58,
-      "globalPriority": 58
-    },
-    "ckzy.me": {
-      "api": "https://ckzy.me/api.php/provide/vod",
-      "name": "CK-资源",
-      "category": "general",
-      "region": "both",
-      "priority": 59,
-      "globalPriority": 59
+      "globalPriority": 58,
+      "disabled": true
     },
     "souavzyw.com": {
       "api": "https://api.souavzyw.net/api.php/provide/vod",
@@ -493,7 +550,8 @@
       "category": "general",
       "region": "both",
       "priority": 60,
-      "globalPriority": 60
+      "globalPriority": 60,
+      "disabled": true
     },
     "www.xxibaozyw.com": {
       "api": "https://www.xxibaozyw.com/api.php/provide/vod",
@@ -501,7 +559,8 @@
       "category": "general",
       "region": "both",
       "priority": 61,
-      "globalPriority": 61
+      "globalPriority": 61,
+      "disabled": true
     },
     "xiangjiaozyw.com": {
       "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
@@ -509,7 +568,8 @@
       "category": "general",
       "region": "both",
       "priority": 62,
-      "globalPriority": 62
+      "globalPriority": 62,
+      "disabled": true
     },
     "www.msnii.com": {
       "api": "https://www.msnii.com/api/json.php",
@@ -517,7 +577,8 @@
       "category": "general",
       "region": "both",
       "priority": 63,
-      "globalPriority": 63
+      "globalPriority": 63,
+      "disabled": true
     },
     "www.pgxdy.com": {
       "api": "https://www.pgxdy.com/api/json.php",
@@ -525,7 +586,8 @@
       "category": "general",
       "region": "both",
       "priority": 64,
-      "globalPriority": 64
+      "globalPriority": 64,
+      "disabled": true
     },
     "www.kxgav.com": {
       "api": "https://www.kxgav.com/api/json.php",
@@ -533,23 +595,8 @@
       "category": "general",
       "region": "both",
       "priority": 65,
-      "globalPriority": 65
-    },
-    "xingba111.com": {
-      "api": "https://xingba222.com/api.php/provide/vod",
-      "name": "杏吧资源",
-      "category": "general",
-      "region": "both",
-      "priority": 66,
-      "globalPriority": 66
-    },
-    "dadizy11.com": {
-      "api": "https://dadiapi.com/feifei",
-      "name": "大地资源",
-      "category": "general",
-      "region": "both",
-      "priority": 67,
-      "globalPriority": 67
+      "globalPriority": 65,
+      "disabled": true
     },
     "semaozy1.com": {
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
@@ -557,15 +604,8 @@
       "category": "general",
       "region": "both",
       "priority": 68,
-      "globalPriority": 68
-    },
-    "aosikazy.com": {
-      "api": "https://aosikazy.com/api.php/provide/vod",
-      "name": "奥斯卡",
-      "category": "general",
-      "region": "both",
-      "priority": 69,
-      "globalPriority": 69
+      "globalPriority": 68,
+      "disabled": true
     }
   },
   "adult_api_site": {}
