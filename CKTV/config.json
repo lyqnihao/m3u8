@@ -6,6 +6,15 @@
     "anime": "Anime"
   },
   "api_site": {
+    "dyttzy": {
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "name": "电影天堂",
+      "category": "general",
+      "region": "cn",
+      "detail": "http://caiji.dyttzyapi.com",
+      "priority": 0,
+      "globalPriority": 0
+    },
     "iqiyizyapi.com": {
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "name": "爱奇艺",
