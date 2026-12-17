@@ -1,9 +1,13 @@
 # 短剧APP
 
-## [短剧之家](https://jackherex.github.io/hongguo-releases/)：
+## [i短剧](https://github.com/my-name-is-alan/iDuanJu)：
  - 多端红果短剧第三方软件，界面设计好，功能不输官方，进度同步功能强大。安卓、TV、PC、iOS端全覆盖。
 
- - 安卓端：https://github.com/jackherex/duanjuzhijia-down-phone
+ - 安卓端：https://github.com/my-name-is-alan/iDuanJu
+
+## [HGTV]()：
+ - 安卓端：
+
 
 # 直播点播列表
 
