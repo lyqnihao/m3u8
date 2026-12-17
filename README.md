@@ -3,11 +3,11 @@
 ## [i短剧](https://github.com/my-name-is-alan/iDuanJu)：
  - 多端红果短剧第三方软件，界面设计好，功能不输官方，进度同步功能强大。安卓、TV、PC、iOS端全覆盖。
 
- - 安卓端：https://github.com/my-name-is-alan/iDuanJu
+ - 安卓端：https://github.com/my-name-is-alan/iDuanJu/releases
 
-## [HGTV]()：
+## [HGTV](https://github.com/pan8664716/HGTV)：
  - 安卓端：
-
+https://github.com/pan8664716/HGTV/releases/
 
 # 直播点播列表
 
