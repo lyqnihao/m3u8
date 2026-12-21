@@ -9,6 +9,11 @@
  - 安卓端：
 https://github.com/pan8664716/HGTV/releases/
 
+## [糖果](https://github.com/jiaguoliang2022/guoapp)
+ - 安卓端：
+https://github.com/jiaguoliang2022/guoapp/releases/
+
+
 # 直播点播列表
 
 ## 直播
